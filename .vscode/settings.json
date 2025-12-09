@@ -1,0 +1,9 @@
+{
+    "chat.mcp.serverSampling": {
+        "MCP-3IA2/.vscode/mcp.json: calculator": {
+            "allowedModels": [
+                "copilot/auto"
+            ]
+        }
+    }
+}

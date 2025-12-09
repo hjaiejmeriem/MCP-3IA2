@@ -1,0 +1,39 @@
+{
+  "servers": {
+    "sayHello": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "main.py"
+      ]
+    },
+
+    "calculator": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "calculator.py"
+      ]
+    },
+
+    "flightInfo": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "flight_server.py"
+      ]
+    },
+
+    "openlibrary": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "openlibrary_mcp.py"
+      ]
+    }
+  }
+}
