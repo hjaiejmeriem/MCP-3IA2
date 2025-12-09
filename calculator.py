@@ -20,5 +20,7 @@ def divide(a: float, b: float) -> float:
         return "Erreur : division par zéro "
     return a / b
 
-if _name_ == "_main_":
+
+
+if __name__ == "__main__":
     mcp.run(transport="http")
